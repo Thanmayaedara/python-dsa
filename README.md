@@ -1,6 +1,6 @@
-# Python coding problems
+# python-dsa
 
-Practice solutions to classic coding interview problems in Python.
+Data structures and algorithms practice in Python: classic interview problems with tests.
 
 ## Problems
 
