@@ -73,3 +73,15 @@ if __name__ == "__main__":
     print(is_palindrome_optimize_memory(10)) #false
     print(is_palindrome_optimize_memory(121)) #true
 
+
+def is_palindrome(x):
+    if ( x < 0 ) or (x % 10 == 0 and x != 0):
+        return False
+
+    half_reversed = 0
+    while x > half_reversed:
+        half_reversed = half_reversed * 10 + x % 10
+        x //= 10
+
+    return x == half_reversed or x == half_reversed // 10
+

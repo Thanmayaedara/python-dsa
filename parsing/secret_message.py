@@ -4,13 +4,13 @@ from bs4 import BeautifulSoup
 
 def print_secret_message(doc_url: str) -> None:
     """
-    Fetches a published Google Doc containing a table of
+    Fetches a published online document containing a table of
     (x-coordinate, character, y-coordinate) triples, and prints
     the grid of characters they describe. When printed in a
     fixed-width font, the grid forms a graphic of uppercase
     letters (the secret message).
 
-    :param doc_url: URL of the published Google Doc.
+    :param doc_url: URL of the published online document.
     """
     points = _fetch_points(doc_url)
     grid = _build_grid(points)

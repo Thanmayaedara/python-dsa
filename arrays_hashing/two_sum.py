@@ -34,6 +34,18 @@ def two_sum_duplicate(nums, target):
     raise ValueError('no solution found')
 
 
+def two_sum_latest(nums, target):
+    seen = {}
+    for i,n in enumerate(nums):
+        complement = target - n
+        if complement in seen:
+            return [i, seen[complement]]
+        seen[n] = i
+    raise ValueError("no solution found")
+
+
+
+
 
 
 

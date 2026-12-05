@@ -1,4 +1,4 @@
-from palindrome_number import (
+from math_problems.palindrome_number import (
     is_palindrome_brute_force,
     is_palindrome_convert_to_string,
     is_palindrome_optimize_memory,

@@ -46,3 +46,18 @@ if __name__ == "__main__":
     print(get_len_of_longest_substring("abcabcbb"))
     print(get_len_of_longest_substring(1212))
 
+
+def longest_substring(s):
+    seen = set()
+    left = 0
+    maxlength = 0
+    for right in range(len(s)):
+        while s[right] in seen:
+            seen.discard(left)
+            left += 1
+        seen.add(s[right])
+        maxlength = max(maxlength, right-left + 1)
+
+    return maxlength
+
+

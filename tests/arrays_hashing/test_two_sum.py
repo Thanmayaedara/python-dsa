@@ -1,6 +1,6 @@
 import pytest
 
-from two_sum import two_sum
+from arrays_hashing.two_sum import two_sum
 
 
 def test_finds_pair():

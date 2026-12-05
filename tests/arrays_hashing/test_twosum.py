@@ -1,4 +1,4 @@
-from twosum import get_target_two_sum_brute_force, get_target_two_sum_hash_map
+from arrays_hashing.twosum import get_target_two_sum_brute_force, get_target_two_sum_hash_map
 
 
 def test_get_target_two_sum_brute_force ():
